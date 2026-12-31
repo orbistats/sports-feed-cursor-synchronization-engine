@@ -1,0 +1,148 @@
+{
+  "_note": "SYNTHETIC DATA ONLY. Invented for tests and the demo.",
+  "batches": {
+    "0": {
+      "ok": true,
+      "dataProvider": "SYNTHETIC",
+      "total": 3,
+      "messages": [
+        {
+          "id": "syn-1",
+          "createdAt": "2030-01-01T00:00:00Z",
+          "dataProvider": "SYNTHETIC",
+          "data": {
+            "orbistatsId": "SYN-100",
+            "sport": "CS2",
+            "version": 1,
+            "status": "live",
+            "live": true,
+            "score": {
+              "totalHomeScore": 0,
+              "totalAwayScore": 0
+            },
+            "name": "SYNTHETIC Alpha vs Beta"
+          }
+        },
+        {
+          "id": "syn-2",
+          "createdAt": "2030-01-01T00:00:00Z",
+          "dataProvider": "SYNTHETIC",
+          "data": {
+            "orbistatsId": "SYN-100",
+            "sport": "CS2",
+            "version": 2,
+            "status": "live",
+            "live": true,
+            "score": {
+              "totalHomeScore": 1,
+              "totalAwayScore": 0
+            }
+          }
+        },
+        {
+          "id": "syn-3",
+          "createdAt": "2030-01-01T00:00:00Z",
+          "dataProvider": "SYNTHETIC",
+          "data": {
+            "orbistatsId": "SYN-100",
+            "sport": "CS2",
+            "version": 2,
+            "status": "live",
+            "live": true,
+            "markets": [
+              {
+                "name": "SYNTHETIC winner",
+                "home": 1.5,
+                "away": 2.4
+              }
+            ]
+          }
+        }
+      ],
+      "cursor": "101"
+    },
+    "101": {
+      "ok": true,
+      "dataProvider": "SYNTHETIC",
+      "total": 3,
+      "messages": [
+        {
+          "id": "syn-2",
+          "createdAt": "2030-01-01T00:00:00Z",
+          "dataProvider": "SYNTHETIC",
+          "data": {
+            "orbistatsId": "SYN-100",
+            "sport": "CS2",
+            "version": 2,
+            "status": "live",
+            "live": true,
+            "score": {
+              "totalHomeScore": 1,
+              "totalAwayScore": 0
+            }
+          }
+        },
+        {
+          "id": "syn-4",
+          "createdAt": "2030-01-01T00:00:00Z",
+          "dataProvider": "SYNTHETIC",
+          "data": {
+            "orbistatsId": "SYN-100",
+            "sport": "CS2",
+            "version": 4,
+            "status": "live",
+            "live": true,
+            "score": {
+              "totalHomeScore": 3,
+              "totalAwayScore": 1
+            }
+          }
+        },
+        {
+          "id": "syn-5",
+          "createdAt": "2030-01-01T00:00:00Z",
+          "dataProvider": "SYNTHETIC",
+          "data": {
+            "orbistatsId": "SYN-100",
+            "sport": "CS2",
+            "version": 3,
+            "status": "live",
+            "live": true,
+            "score": {
+              "totalHomeScore": 2,
+              "totalAwayScore": 1
+            }
+          }
+        }
+      ],
+      "cursor": "205"
+    },
+    "205": {
+      "ok": true,
+      "dataProvider": "SYNTHETIC",
+      "total": 2,
+      "messages": [
+        {
+          "id": "syn-6",
+          "data": {
+            "sport": "CS2"
+          }
+        },
+        {
+          "id": "syn-7",
+          "createdAt": "2030-01-01T00:00:00Z",
+          "dataProvider": "SYNTHETIC",
+          "data": {
+            "orbistatsId": "SYN-200",
+            "sport": "CS2",
+            "version": 1,
+            "status": "prematch",
+            "live": false,
+            "name": "SYNTHETIC Gamma vs Delta"
+          }
+        }
+      ],
+      "cursor": "260"
+    }
+  }
+}
